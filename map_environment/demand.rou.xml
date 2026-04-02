@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" maxSpeed="13.9"/>
+
+    <route id="n_to_s" edges="north_in south_out"/>
+    <route id="n_to_e" edges="north_in east_out"/>
+    <route id="n_to_w" edges="north_in west_out"/>
+
+    <route id="s_to_n" edges="south_in north_out"/>
+    <route id="s_to_e" edges="south_in east_out"/>
+    <route id="s_to_w" edges="south_in west_out"/>
+
+    <route id="e_to_w" edges="east_in west_out"/>
+    <route id="e_to_n" edges="east_in north_out"/>
+    <route id="e_to_s" edges="east_in south_out"/>
+
+    <route id="w_to_e" edges="west_in east_out"/>
+    <route id="w_to_n" edges="west_in north_out"/>
+    <route id="w_to_s" edges="west_in south_out"/>
+
+    <!-- High probability flows will create natural heavy congestion -->
+    <flow id="flow_n_s" type="car" route="n_to_s" begin="0" end="5000" probability="0.3"/>
+    <flow id="flow_n_e" type="car" route="n_to_e" begin="0" end="5000" probability="0.1"/>
+    <flow id="flow_n_w" type="car" route="n_to_w" begin="0" end="5000" probability="0.1"/>
+
+    <flow id="flow_s_n" type="car" route="s_to_n" begin="0" end="5000" probability="0.4"/>
+    <flow id="flow_s_e" type="car" route="s_to_e" begin="0" end="5000" probability="0.1"/>
+    <flow id="flow_s_w" type="car" route="s_to_w" begin="0" end="5000" probability="0.1"/>
+
+    <flow id="flow_e_w" type="car" route="e_to_w" begin="0" end="5000" probability="0.2"/>
+    <flow id="flow_e_n" type="car" route="e_to_n" begin="0" end="5000" probability="0.1"/>
+    <flow id="flow_e_s" type="car" route="e_to_s" begin="0" end="5000" probability="0.1"/>
+
+    <flow id="flow_w_e" type="car" route="w_to_e" begin="0" end="5000" probability="0.3"/>
+    <flow id="flow_w_n" type="car" route="w_to_n" begin="0" end="5000" probability="0.1"/>
+    <flow id="flow_w_s" type="car" route="w_to_s" begin="0" end="5000" probability="0.1"/>
+</routes>
